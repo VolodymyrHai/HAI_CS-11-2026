@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+}
+
+.top_section {
+    background-color: #444444;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+}
+
+.menu_heading {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+.cross_button {
+    color: gray;
+    cursor: pointer;
+    text-align: center;
+    font-size: 15px;
+    border: none;
+    background-color: transparent;
+}
+
+.input_section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    padding: 25px;
+    background-color: #5e5e5e;
+    justify-items: center;
+}
+
+.time_block {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: white;
+}
+
+.time_selector {
+    display: flex;
+    height: 50px;
+}
+
+.time_selector button {
+    width: 50px;
+    border: none;
+    background-color: #eeeeee;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.time_select {
+    border: none;
+    background-color: white;
+    text-align: center;
+    font-size: 20px;
+    width: 50px;
+}
+
+.title_for_the_timer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: white;
+    grid-column: 1/4;
+    width: 79%;
+}
+
+.title_for_the_timer input {
+    height: 50px;
+}
+
+.buttons {
+    background-color: #5e5e5e;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 0 0 20px;
+}
+
+.button_cancel {
+    border: none;
+    background-color: white;
+    width: 100px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.button_start {
+    border: none;
+    background-color: #4aae71;
+    color: white;
+    margin-right: 170px;
+    width: 100px;
+    height: 50px;
+    cursor: pointer;
+}

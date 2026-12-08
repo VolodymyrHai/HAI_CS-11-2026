@@ -1,0 +1,146 @@
+.timer_card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: white;
+    border: 1px solid rgb(210, 210, 210);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.timer_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.timer_time {
+    font-size: 36px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+    color: rgb(50, 50, 50);
+}
+
+.timer_title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 500;
+    color: rgb(50, 50, 50);
+}
+
+.general_duration {
+    color: rgb(22, 166, 158);
+    font-size: 16px;
+}
+
+.timer_buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.timer_buttons button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.toggle_button {
+    background-color: rgb(22, 166, 158);
+    color: white;
+}
+
+.toggle_button:hover {
+    background-color: rgb(17, 135, 128);
+}
+
+.reset_button {
+    background-color: rgb(230, 230, 230);
+    color: rgb(50, 50, 50);
+}
+
+.reset_button:hover {
+    background-color: rgb(210, 210, 210);
+}
+
+.delete_button {
+    background-color: rgb(245, 225, 225);
+    color: rgb(180, 45, 45);
+}
+
+.delete_button:hover {
+    background-color: rgb(235, 190, 190);
+}
+
+.timer_buttons button:disabled {
+    opacity: 0.4;
+}
+
+.title_section {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.editing_section {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.edit_input {
+    padding: 7px 10px;
+    border: 1px solid rgb(170, 170, 170);
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.edit_button,
+.save_button,
+.cancel_button {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.edit_button {
+    background-color: rgb(225, 230, 245);
+    color: rgb(75, 95, 150);
+}
+
+.edit_button:hover {
+    background-color: rgb(205, 215, 240);
+}
+
+.save_button {
+    background-color: rgb(22, 166, 158);
+    color: white;
+}
+
+.save_button:hover {
+    background-color: rgb(17, 135, 128);
+}
+
+.cancel_button {
+    background-color: rgb(230, 230, 230);
+    color: rgb(50, 50, 50);
+}
+
+.cancel_button:hover {
+    background-color: rgb(210, 210, 210);
+}

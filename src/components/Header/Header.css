@@ -1,0 +1,34 @@
+* {
+    box-sizing: border-box;
+}
+
+.bg_grey {
+    background-color: #444444;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+.my_timers {
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+}
+
+.add_timer {
+    background-color: #169e9c;
+    color: white;
+    border-radius: 5px;
+    height: 40px;
+    width: 100px;
+    text-align: center;
+    border: 0;
+    text-wrap: nowrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
