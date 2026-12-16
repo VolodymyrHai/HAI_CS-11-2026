@@ -1,83 +1,53 @@
 import './Book_Collection.css';
 
-function Book_Collection () {
+function Book({ image, name, oldPrice, newPrice }) {
+    return (
+        <div className='grid_column'>
+            <img className='img_books' src={image} alt={name} />
+
+            <div className='book_name'>
+                {name}
+            </div>
+
+            <div>
+                <span className='crossed_price'>${oldPrice}</span>{' '}
+                <span className='current_price'>${newPrice}</span>
+            </div>
+
+            <button className='button_collection'>
+                Add to cart
+            </button>
+        </div>
+    );
+}
+
+const book_data = [
+    { image: "/images/book-1.png", name: "Quiet Bloom", oldPrice: "50.00", newPrice: "24.00" },
+    { image: "/images/book-2.png", name: "Sea of Light", oldPrice: "20.00", newPrice: "17.00" },
+    { image: "/images/book-3.png", name: "Golden Silence", oldPrice: "23.00", newPrice: "12.00" },
+    { image: "/images/book-4.png", name: "House of Ferns", oldPrice: "25.00", newPrice: "19.00" },
+    { image: "/images/book-5.png", name: "Soft Horizons", oldPrice: "25.00", newPrice: "20.00" },
+    { image: "/images/book-6.png", name: "Morning Glass", oldPrice: "10.00", newPrice: "7.00" }
+]
+
+function Book_Collection() {
     return (
         <section className='section_book_collection'>
             <div className='book_collection'>
                 Book Collection
             </div>
+
             <div className='my_books'>
                 My Books
             </div>
+
             <div className='grid_books'>
-                <div className='grid_column'>
-                    <img className='img_books' src="/images/book-1.png"/>
-                    <div className='book_name'>
-                        Quiet Bloom
-                    </div>
-                    <div>
-                        <span className='crossed_price'>$50.00</span> <span className='current_price'>$24.00</span>
-                    </div>
-                    <button className='button_collection'>Add to cart</button>
-                </div>
-
-                <div className='grid_column'>
-                    <img className='img_books' src="/images/book-2.png"/>
-                    <div className='book_name'>
-                        Sea of Light
-                    </div>
-                    <div>
-                        <span className='crossed_price'>$20.00</span> <span className='current_price'>$17.00</span>
-                    </div>
-                    <button className='button_collection'>Add to cart</button>
-                </div>
-
-                <div className='grid_column'>
-                    <img className='img_books' src="/images/book-3.png"/>
-                    <div className='book_name'>
-                        Golden Silence
-                    </div>
-                    <div>
-                        <span className='crossed_price'>$23.00</span> <span className='current_price'>$12.00</span>
-                    </div>
-                    <button className='button_collection'>Add to cart</button>
-                </div>
-
-                <div className='grid_column'>
-                    <img className='img_books' src="/images/book-4.png"/>
-                    <div className='book_name'>
-                        House of Ferns
-                    </div>
-                    <div>
-                        <span className='crossed_price'>$25.00</span> <span className='current_price'>$19.00</span>
-                    </div>
-                    <button className='button_collection'>Add to cart</button>
-                </div>
-
-                <div className='grid_column'>
-                    <img className='img_books' src="/images/book-5.png"/>
-                    <div className='book_name'>
-                        Soft Horizons
-                    </div>
-                    <div>
-                        <span className='crossed_price'>$25.00</span> <span className='current_price'>$20.00</span>
-                    </div>
-                    <button className='button_collection'>Add to cart</button>
-                </div>
-
-                <div className='grid_column'>
-                    <img className='img_books' src="/images/book-6.png"/>
-                    <div className='book_name'>
-                        Morning Glass
-                    </div>
-                    <div>
-                        <span className='crossed_price'>$10.00</span> <span className='current_price'>$7.00</span>
-                    </div>
-                    <button className='button_collection'>Add to cart</button>
-                </div>
+                {
+                    book_data.map(el => <Book {...el} />)
+                }
             </div>
         </section>
     );
 }
 
-export default Book_Collection
+export default Book_Collection;
